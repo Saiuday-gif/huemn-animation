@@ -1,0 +1,37 @@
+.animated-container {
+  height: 400vh;
+  position: relative;
+}
+
+.headline {
+  position: sticky;
+  top: 20%;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.feature {
+  position: sticky;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.mockup {
+  width: 300px;
+  height: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mockup img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}

@@ -1,0 +1,17 @@
+import React from 'react';
+import mockupImg from '../assets/mockup.png'; // Ensure the path is correct
+
+const MockupComponent = () => {
+  return (
+    <div style={{ textAlign: 'center', marginTop: '50px' }}>
+      <h2>Browser Mockup Example</h2>
+      <img
+        src={mockupImg}
+        alt="Mockup"
+        style={{ width: '300px', borderRadius: '20px' }}
+      />
+    </div>
+  );
+};
+
+export default MockupComponent;
